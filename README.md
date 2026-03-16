@@ -1,32 +1,34 @@
-# Project Management Tool
+# Project Management Tool - Frontend
 
-A full-stack project management application with user authentication, project and task tracking.
+React + TypeScript frontend for the Project Management Tool with Redux state management, Bootstrap styling, and comprehensive form validation.
 
-## Features
+Default Login Credentials
 
-- User Authentication (JWT-based)
-- Project CRUD operations
-- Task CRUD operations with status filtering
-- Pagination and search on projects
-- Form validation with React Hook Form and Yup
-- State management with Redux Toolkit
-- Bootstrap for styling
+Email: test@example.com
+Password: Test@123
 
-## Tech Stack
+## 📋 Features
 
-- Backend: Node.js, Express.js, MongoDB with Mongoose
-- Frontend: React with TypeScript, Redux Toolkit, Bootstrap
-- Authentication: JWT with bcrypt
+- ✅ **JWT Authentication** - Login/Register with token storage
+- ✅ **Project Management** - Create, view, update, and delete projects
+- ✅ **Task Management** - Create, view, update, and delete tasks
+- ✅ **Task Filtering** - Filter tasks by status (todo, in-progress, done)
+- ✅ **Project Search** - Search projects by title
+- ✅ **Pagination** - Navigate through projects
+- ✅ **Form Validation** - React Hook Form with Yup schema validation
+- ✅ **State Management** - Redux Toolkit for global state
+- ✅ **TypeScript** - Full type safety throughout
+- ✅ **Responsive Design** - Bootstrap 5 for mobile-friendly UI
 
-## Installation
+## 🛠️ Tech Stack
 
-### Prerequisites
+- **Framework**: React 18 with TypeScript
+- **Build Tool**: Vite
+- **State Management**: Redux Toolkit
+- **Routing**: React Router v6
+- **Forms**: React Hook Form + Yup
+- **HTTP Client**: Axios
+- **Styling**: Bootstrap 5
+- **Authentication**: JWT (localStorage)
 
-- Node.js (v24.11.1)
-- MongoDB Atlas account 
 
-### Backend Setup
-
-1. Navigate to backend directory:
-```bash
-cd backend
